@@ -1,0 +1,19 @@
+{
+  "event_id": "evt-0001",
+  "command_id": "cmd-0001",
+  "event_type": "RESERVED",
+  "schema_version": 1,
+  "sku_id": "SKU-1042",
+  "location_id": "WH-HYD-01",
+  "channel": "WEB",
+  "reservation_id": "res-0001",
+  "quantity": 1,
+  "stock_version": 42,
+  "sellable_on_hand": 3,
+  "reserved": 1,
+  "available_to_promise": 2,
+  "event_time": "2026-12-11T05:00:00Z",
+  "ingested_at": "2026-12-11T05:00:00.050Z",
+  "committed_at": "2026-12-11T05:00:00.080Z",
+  "expires_at": "2026-12-11T05:15:00Z"
+}
